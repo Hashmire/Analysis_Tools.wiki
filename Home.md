@@ -2,7 +2,7 @@
 
 The Vulnerability Analysis and Enrichment Tools are intended to serve many needs across the vulnerability management ecosystem. This project is intended to serve as a workspace to generate proof-of-concept interfaces, as various projects mature past this repository they may no longer continue to be supported.  
 
-## Current projects:
+## Current projects
 
 ### CPE Applicability Generator
 
@@ -24,17 +24,17 @@ Secondary Purpose(s):
 - Provide feedback to CVE record contributors regarding the usefulness of the Affects section data for CPE automation efforts
 
 The following examples are hosted in this repository and are updated to align with the existing main branch:  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2022-48655  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2023-5541  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2023-33009  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2023-41842  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-0057  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-2469  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-20698  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-3371  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-12355  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-20359  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-20515  
-https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-21389  
+[CVE-2022-48655](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2022-48655)  
+[CVE-2023-5541](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2023-5541)  
+[CVE-2023-33009](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2023-33009)  
+[CVE-2023-41842](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2023-41842)  
+[CVE-2024-0057](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-0057)  
+[CVE-2024-2469](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-2469)  
+[CVE-2024-20698](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-20698)  
+[CVE-2024-3371](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-3371)  
+[CVE-2024-12355](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-12355)  
+[CVE-2024-20359](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-20359)  
+[CVE-2024-20515](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-20515)  
+[CVE-2024-21389](https://hashmire.github.io/Analysis_Tools/generated_pages/CVE-2024-21389)  
 
-The full dataset of generated pages can be found at https://github.com/Hashmire/cpeApplicabilityGeneratorPages
+The full dataset of generated pages can be found at [Hashmire/cpeApplicabilityGeneratorPages](https://github.com/Hashmire/cpeApplicabilityGeneratorPages).
