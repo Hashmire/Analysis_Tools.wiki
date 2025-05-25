@@ -37,7 +37,7 @@ Within each row of the main table on the left side, below the Row Actions, is a 
          - **Wildcard Patterns** - Version data contains wildcard patterns requiring special handling
          - **Has Version Changes** - Indicates versions contain change history information
 
-      - Source Data Concern Badges (Orange)
+      - Source Data Concern Badges (Purple)
          - **Platforms Data Concern** - Unexpected platforms data detected
          - **Versions Data Concern** - Version formatting issues found
          - **CPEs Array Data Concern** - CPEs array contains formatting issues
@@ -60,6 +60,8 @@ Within each row of the main table on the left side, below the Row Actions, is a 
       Depending on the type of information present within the CVE List affected array, one or more rows will populate with relevant information. Supported properties are `vendor`, `product`, `repo`, `collectionURL`, `packageName`, `platforms`, `modules`, `programFiles` and `programRoutines`
    - Raw Platform Data
       A JSON snippet of the relevant affected array entry for the row. While this can be useful for context about the row data, this is primarily to assist with bug reporting and troubleshooting. 
+
+---
 
 ## Provenance Assistance
 
@@ -95,5 +97,69 @@ The Provenance Assistance feature provides source validation context through sev
    
    Each card provides contextual information through tooltips, uses a consistent visual design, and automatically collapses when matching CPEs are found to maintain interface focus.  
 
+---
+
 ## Custom CPE Builder
+
+The Custom CPE Builder is a specialized component of the Analysis Tools suite that enables users to manually create properly formatted Common Platform Enumeration (CPE) strings when automatic suggestions are insufficient or fail. It provides a user-friendly interface for constructing CPE 2.3 format strings that correctly identify vulnerable software, hardware, or operating systems.
+
+## Core Functionality
+
+### CPE String Construction
+
+The builder provides a structured form interface for creating CPE 2.3 strings with fields for:
+
+_NOTE: User should not input CPE 2.3 encodings, the tool does this for you. Review the Real-time preview to ensure the proper string is created._
+- **Part Type**: Selection between Application (a), Operating System (o), or Hardware (h)
+- **Vendor**: The manufacturer or developer of the product
+- **Product**: The specific product name
+- **Target Software**: The software environment where the component runs
+- **Target Hardware**: The hardware environment where the component runs
+- **Other**: Additional classification information
+
+### Real-time Preview
+
+As users input data, the tool automatically:
+- Displays a real-time preview of the generated CPE string
+- Properly formats components according to CPE 2.3 specification
+- Shows the complete string in the format: `cpe:2.3:part:vendor:product:*:*:*:*:*:target-sw:target-hw:other`
+
+### **Apply Custom CPE**:
+   - Newly created CPEs appear in the selection table of CPE Suggestions
+   - Custom CPE selections can be toggled for inclusion in JSON generation
+
+This feature significantly enhances the tool's flexibility by allowing users to create CPE Base Strings when primary automated systems fail to identify the appropriate CPE Base Strings.
+
+---
+
 ## CPE Suggestions
+
+### What is the CPE Suggestion Feature?
+The CPE Suggestion feature is an intelligent component of the CVE Analysis Tool that automatically recommends potential Common Platform Enumeration (CPE) strings for each vulnerability you're analyzing. CPEs are standardized identifiers that precisely describe affected products, including their vendor, product name, version information, and other characteristics.
+
+### Why It Matters
+When analyzing a vulnerability, determining exactly which systems and software are affected is critical. Manually creating these CPE strings requires deep knowledge of the CPE format and can be time-consuming. The CPE Suggestion feature does this heavy lifting for you by:
+
+Analyzing the vulnerability description and metadata
+Identifying mentioned products and vendors
+Suggesting the most relevant CPE strings in standardized format
+Ranking them in order of likely relevance
+
+### How the "Top 10" Suggestions Are Generated
+For each affected platform in a vulnerability, the tool shows you the 10 most relevant CPE suggestions. Here's how these are sourced and ranked:
+
+Initial Data Collection: The tool extracts product and vendor names from:
+
+- The vulnerability description
+- The official "affected" field in the CVE record
+- Any platform-specific details in the vulnerability
+
+NVD Database Queries: For other products, the tool queries the National Vulnerability Database API to find matching CPE records.
+
+Intelligent Ranking: The suggestions are sorted based on:
+
+- Exact matches between the mentioned product name and CPE product name
+- Similarity scores between the mentioned vendor and the CPE vendor
+- Historical accuracy for similar vulnerabilities
+- Special priority given to common platforms
+- Selection Process: After ranking all possible matches, the system selects only the top 10 most relevant suggestions to display in the table, balancing comprehensiveness with usability.
