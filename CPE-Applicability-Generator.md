@@ -103,8 +103,6 @@ The Provenance Assistance feature provides source validation context through sev
 
 The Custom CPE Builder is a specialized component of the Analysis Tools suite that enables users to manually create properly formatted Common Platform Enumeration (CPE) strings when automatic suggestions are insufficient or fail. It provides a user-friendly interface for constructing CPE 2.3 format strings that correctly identify vulnerable software, hardware, or operating systems.
 
-## Core Functionality
-
 ### CPE String Construction
 
 The builder provides a structured form interface for creating CPE 2.3 strings with fields for:
